@@ -72,7 +72,7 @@ Taking the multi-scale actor critic Morris [model] (https://github.com/mllofriu/
 
 This will run 2 individuals in parallel, until all 32 individuals are executed. The output and error are redirected to the "out" file. Thus, `tail -f out` will show it in realtime.
 
-Now, the runtime plots (see the model's page) will include information from all individuals and groups. Notice that only recall has both groups, as the Control group does not run the Training trial.
+Now, the runtime plots (see the model's page) will include information from all individuals and groups. 
 
 ![](https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/allindiv/runtimesEpisodebox.Training.pdf.png)
 

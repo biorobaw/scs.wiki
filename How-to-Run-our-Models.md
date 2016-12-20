@@ -31,7 +31,9 @@ To run a model, one needs to specify the following:
 * The individual to be executed: this is a numeric index. When running a single instance, this is irrelevant, it can be always 0. 
 
 To run the model, the visualExec.sh script can be used. When in the scs folder:
+
 `./scripts/visualExec.sh <XML file> <log folder> <group name> <individual number>`
 
 For example, to run the Multiple-T with replay [model](https://github.com/mllofriu/scs/wiki/Multiple-T-Task-with-Intra-Hippocampal-Connectivity-Learning-and-Replay):
+
 `./scripts/visualExec.sh multiscalemodel/src/edu/usf/ratsim/experiment/xml/multipleTexperiment.xml logs/multTtest/ Control 0`

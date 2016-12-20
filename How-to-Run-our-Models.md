@@ -69,6 +69,6 @@ Taking the multi-scale actor critic Morris [model] (https://github.com/mllofriu/
 
 `./scripts/runAllSerial.sh multiscalemodel/src/edu/usf/ratsim/experiment/xml/morris/multiscale/actorcritic/virtual.xml logs/testParallelMSACMorris/ 2 16`
 
-This will run 2 individuals in parallel, until all 32 individuals are executed. 
+This will run 2 individuals in parallel, until all 32 individuals are executed. The output and error are redirected to the "out" file. Thus, `tail -f out` will show it in realtime.
 
 Now, the runtime plots (see the model's page) will include information from all individuals and groups. 

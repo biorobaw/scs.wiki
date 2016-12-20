@@ -1,10 +1,22 @@
 # Introduction
 
-Our models are implemented using the [SCS](https://github.com/mllofriu/scs) platform. In order to run them, java must be installed, the platform source must be cloned and compiled, and the model has to be ran from a terminal. We recommend to run them in ubuntu, as it is our main platform of development. 
+Our models are implemented using the [SCS](https://github.com/mllofriu/scs) platform. In order to run them, java and R must be installed, the platform source must be cloned and compiled, and the model has to be ran from a terminal. We recommend to run them in ubuntu, as it is our main platform of development. 
 
 # Installing Java
 
 The Java SDK, version 7 or newer must be downloaded and installed. We recommend using the Oracle version. Follow [this](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) instructions to install it.
+
+# Installing R
+
+Go to [this](https://www.r-project.org/) page for information. 
+
+After installing R, the following packages must be installed (this vector is saved in installedpackages.rda in the scs folder).
+ [1] "Rmpi"         "akima"        "manipulate"   "plotrix"      "rstudio"     
+ [6] "RColorBrewer" "Rcpp"         "XML"          "animation"    "colorspace"  
+[11] "dichromat"    "digest"       "doParallel"   "foreach"      "ggplot2"     
+[16] "gtable"       "iterators"    "labeling"     "munsell"      "plotrix"     
+[21] "plyr"         "proto"        "reshape2"     "rgeos"        "scales"      
+[26] "shape"        "sp"           "stringr" 
 
 # Getting SCS sources
 

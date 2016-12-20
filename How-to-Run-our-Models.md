@@ -56,3 +56,19 @@ For example, to run the Multiple-T with replay [model](https://github.com/mllofr
 # Visualizing the simulation
 
 When using the VirtualUniverse simulator (default), the simulation can be visualized by enabling it in the experiment XML. The <universe> tag at the top, contains a <display> tag, which if set to true, the simulation is displayed. The <sleep> parameter in each trial (also in the XML file) specifies the sleep time in milliseconds between cycles. 
+
+# Running Batch 
+
+Many individuals must be simulated to get statistical information about the groups' performance.
+
+The XML file defines a number of individuals per group. Some scripts are included to run many individuals in parallel. Using the script scripts/runAllSerial.sh, one can run all the individuals at once:
+
+`./scripts/runAllSerial.sh <XML> <log folder> <number of groups> <number of individuals>`
+
+Taking the multi-scale actor critic Morris [model] (https://github.com/mllofriu/scs/wiki/Multi-Scale-Actor-Critic-Morris-Maze-Model), there are 2 groups with 16 individuals each:
+
+`./scripts/runAllSerial.sh multiscalemodel/src/edu/usf/ratsim/experiment/xml/morris/multiscale/actorcritic/virtual.xml logs/testParallelMSACMorris/ 2 16`
+
+This will run 2 individuals in parallel, until all 32 individuals are executed. 
+
+Now, the runtime plots (see the model's page) will include information from all individuals and groups. 

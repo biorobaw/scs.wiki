@@ -1,14 +1,26 @@
-# Abstract
+# Short Description
 
-Early on, Small (1901) recognized the importance of unrewarded pre-exposure of animals to the environment to facilitate learning. Blodgett’s (1929) experiments on a multiple-T maze showed how unrewarded pre-exposure of a rat to the environment can increase the learning speed once rewarded trials begin, a latent learning phenomenon. In Blodgett’s experiment, 2 groups of rats were trained to find food on a multiple-T maze, one with pre-exposure and one without. He observed that after the exploration period, the rate at which the pre-exposed group of rats learned the path to the food was much higher than control.
+This is a model for Blodgett's concept of Latent Learning. A multiple T maze is layed out, with the animat starting in one end, and food being place on the other. The hypothesis of this experiment is that non-rewarded preexposure to the environment can help the animat speed up learning in the posterior rewarded trials, when compared to a non exposed individual.
 
-We hypothesize that this higher learning rate could be explained by an improved quality of replay events due to a better “cognitive map” being built during the unrewarded pre-exposure trials. Thus, the pre-exposure group advantage would lie on a better quality of the map at the start of rewarded trials. This better map would allow the pre-exposed rat to generate longer replay events, which could improve offline learning.
+# XML and Parameters
 
-To test this hypothesis we construct a model of spatial navigation based on the three main characteristics stated in Johnson & Redish (2005): the learning of intra-hippocampal synaptic weights, the generation of replay events based on this connectivity and the application of reinforcement learning to the replay trajectories.
+The XML file is in multiscalemodel/src/edu/usf/ratsim/experiment/xml/multipleTexperiment.xml.
 
-We apply this model to Blodgett’s experiments and assess whether the model is able to explain the observed difference in learning rates. We predict that the modulation of intra-hippocampal synapses and replay could constitute a plausible biological mechanism for the latent learning phenomenon observed in Blodgett’s experiments.
+Some important parameters:
+* discountFactor: the reinforcement learning discount factor
+* learningRate: the reinforcement learning learning rate
+* wTransitionLR: the connectivity matrix learning rate
+* cantReplay: number of simulated replay events after the animat reaches the reward
+* replayThres: the activity threshold to consider a replay event as finished
 
-We also predict that pre-exposure animals would present replay events that cover longer distances.
+# Experiment Groups and Trials
 
-# How to Run the Model
+The trials are the following:
+* Habituation: no food is put in the maze, the animat is allowed to explore for 2000 simulation cycles.
+* Learning: food is placed in the maze. 40 episodes are executed, which end on timeout (2000 cycles) or when the animat reaches the reward.
+
+The groups are the following:
+* Control: executes Habituation and Learning
+* NoHab: only executes Learning
+* NoReplay: same as NoHab, but replay is disabled (cantReplay = 0).
 

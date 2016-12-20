@@ -14,7 +14,7 @@ Visit [this](https://github.com/mllofriu/scs/wiki/How-to-Run-our-Models) page to
 The focus of our lab (Bio-Robotics Lab - USF) is spatial cognition models. We have programmed some models using this framework:
 * Multiple T task with intra-hippocampal connectivity learning and replay. [Model Page](https://github.com/mllofriu/scs/wiki/Multiple-T-Task-with-Intra-Hippocampal-Connectivity-Learning-and-Replay)
 * Simple Morris Maze task
-* Multi-Scale actor critic Morris Maze task [Model Page] (https://github.com/mllofriu/scs/wiki/Multi-Scale-Actor-Critic-Morris-Maze-Model)
+* Multi-Scale actor critic Morris Maze task. [Model Page] (https://github.com/mllofriu/scs/wiki/Multi-Scale-Actor-Critic-Morris-Maze-Model)
 * Multi-Feeder task with septo/temporal HPC inactivation 
 
 # Integration with other Simulator

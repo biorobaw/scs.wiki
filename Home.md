@@ -17,3 +17,6 @@ The focus of our lab (Bio-Robotics Lab - USF) is spatial cognition models. We ha
 * Multi-Scale actor critic Morris Maze task
 * Multi-Feeder task with septo/temporal HPC inactivation 
 
+# Integration with other Simulator
+
+SCS allows to integrate with the MORSE simulator, if a more in-detail simulation taking physics into account is needed. Check this [page](https://github.com/mllofriu/scs/wiki/MORSE-Simulator-Integration) to learn more.

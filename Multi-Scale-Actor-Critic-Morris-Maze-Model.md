@@ -51,3 +51,12 @@ In the Recall/plots folder, a runtimes plots can also be found. It should look l
 
 ![]
 (https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/recall/runtimesEpisodebox.Recall.pdf.png)
+
+# Output from all individuals
+
+If all individuals are executed, the plots should look like below. Notice that only recall has both groups, as the Control group does not run the Training trial.
+
+![](https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/allindiv/runtimesEpisodebox.Training.pdf.png)
+
+![](https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/allindiv/runtimesEpisodebox.Recall.pdf.png)
+

@@ -35,4 +35,8 @@ Some important parameters are:
 
 **Control**: only executes the recall trial, serving as a negative control.
 
- 
+# Expected output
+
+For one individual, the Training/plots/ folder withing the logs folder should contain the runtimesEpisodebox.Training.pdf plot. It should look as follows:
+
+

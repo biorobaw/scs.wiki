@@ -26,9 +26,12 @@ Alternatively, a zip of the source can be downloaded and extracted from the [SCS
 
 # Compiling
 
-In a Linux environment, the script compile.sh can be invoked by typing:
+The compilation is done through the use of ant. If ant is not installed, it can be installed (in Ubuntu):
+`sudo apt-get install ant`
+
+Then:
 `cd scs
-./scripts/compile.sh`
+ant compile`
 
 It should all compile without errors. 
 

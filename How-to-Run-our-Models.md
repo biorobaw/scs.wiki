@@ -13,3 +13,20 @@ On a Linux environment, we recommend to clone the source. To do so, open a termi
 `git clone git@github.com:mllofriu/scs.git`
 
 Alternatively, a zip of the source can be downloaded and extracted from the [SCS](https://github.com/mllofriu/scs) page.
+
+# Compiling
+
+In a Linux environment, the script compile.sh can be invoked by typing:
+`cd scs
+./scripts/compile.sh`
+
+It should all compile without errors. 
+
+# Running a model
+
+To run a model, one needs to specify the following:
+* The experiment XML file to be used: defines which experiment, and thus which model, is going to be executed. The model's wiki page should specify this information. 
+* The location where the logs should be stored: this is arbitrary, we usually use a subfolder of the logs/ folder.
+* The group to be executed: each experiment xml defines one or more experimental groups. Different groups execute different sets of trials, and sometimes some tasks apply only to certain groups. For example, dorsal hippocampus deactivation will only be performed to the Dorsal group. The wiki page of the model should define the available groups.
+* The individual to be executed: this is a numeric index. When running a single instance, this is irrelevant, it can be always 0. 
+

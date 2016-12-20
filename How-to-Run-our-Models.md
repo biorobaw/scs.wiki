@@ -10,13 +10,11 @@ The Java SDK, version 7 or newer must be downloaded and installed. We recommend 
 
 Go to [this](https://www.r-project.org/) page for information. 
 
-After installing R, the following packages must be installed (this vector is saved in installedpackages.rda in the scs folder).
- [1] "Rmpi"         "akima"        "manipulate"   "plotrix"      "rstudio"     
- [6] "RColorBrewer" "Rcpp"         "XML"          "animation"    "colorspace"  
-[11] "dichromat"    "digest"       "doParallel"   "foreach"      "ggplot2"     
-[16] "gtable"       "iterators"    "labeling"     "munsell"      "plotrix"     
-[21] "plyr"         "proto"        "reshape2"     "rgeos"        "scales"      
-[26] "shape"        "sp"           "stringr" 
+After installing R, some packages must be installed. In a terminal, cd into the scs folder. Execute R, and type:
+`load ("installedpackages.rda")
+for (count in 1:length(installedpackages)) install.packages(installedpackages[count])`
+
+It might prompt for selecting a mirror the first time, pick any one.
 
 # Getting SCS sources
 
@@ -33,6 +31,8 @@ In a Linux environment, the script compile.sh can be invoked by typing:
 ./scripts/compile.sh`
 
 It should all compile without errors. 
+
+After this step, you are ready to run any of the models.
 
 # Running a model
 

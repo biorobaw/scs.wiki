@@ -40,3 +40,14 @@ Some important parameters are:
 For one individual, the Training/plots/ folder withing the logs folder should contain the runtimesEpisodebox.Training.pdf plot. It should look as follows:
 
 ![](https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/training/runtimesEpisodebox.Training.pdf.png)
+
+That folder also contains value and path plots. Each dot represents the location of a conjunctive cell and its color represents its value. The plots should look like:
+
+![](https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/training/valueTraining.Learning.0.2.pdf.png)
+
+![](https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/training/valueTraining.Learning.0.14.pdf.png)
+
+In the Recall/plots folder, a runtimes plots can also be found. It should look like:
+
+![]
+(https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/recall/runtimesEpisodebox.Recall.pdf.png)

@@ -30,3 +30,8 @@ To run a model, one needs to specify the following:
 * The group to be executed: each experiment xml defines one or more experimental groups. Different groups execute different sets of trials, and sometimes some tasks apply only to certain groups. For example, dorsal hippocampus deactivation will only be performed to the Dorsal group. The wiki page of the model should define the available groups.
 * The individual to be executed: this is a numeric index. When running a single instance, this is irrelevant, it can be always 0. 
 
+To run the model, the visualExec.sh script can be used. When in the scs folder:
+`./scripts/visualExec.sh <XML file> <log folder> <group name> <individual number>`
+
+For example, to run the Multiple-T with replay [model](https://github.com/mllofriu/scs/wiki/Multiple-T-Task-with-Intra-Hippocampal-Connectivity-Learning-and-Replay):
+`./scripts/visualExec.sh multiscalemodel/src/edu/usf/ratsim/experiment/xml/multipleTexperiment.xml logs/multTtest/ Control 0`

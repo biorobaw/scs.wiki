@@ -39,4 +39,4 @@ Some important parameters are:
 
 For one individual, the Training/plots/ folder withing the logs folder should contain the runtimesEpisodebox.Training.pdf plot. It should look as follows:
 
-
+![](https://github.com/mllofriu/scs/blob/master/documentation/models/msacmorris/training/runtimesEpisodebox.Training.pdf)

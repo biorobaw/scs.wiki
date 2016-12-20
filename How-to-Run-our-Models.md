@@ -37,3 +37,7 @@ To run the model, the visualExec.sh script can be used. When in the scs folder:
 For example, to run the Multiple-T with replay [model](https://github.com/mllofriu/scs/wiki/Multiple-T-Task-with-Intra-Hippocampal-Connectivity-Learning-and-Replay):
 
 `./scripts/visualExec.sh multiscalemodel/src/edu/usf/ratsim/experiment/xml/multipleTexperiment.xml logs/multTtest/ Control 0`
+
+# Visualizing the simulation
+
+When using the VirtualUniverse simulator (default), the simulation can be visualized by enabling it in the experiment XML. The <universe> tag at the top, contains a <display> tag, which if set to true, the simulation is displayed. The <sleep> parameter in each trial (also in the XML file) specifies the sleep time in milliseconds between cycles. 

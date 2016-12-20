@@ -31,6 +31,7 @@ The compilation is done through the use of ant. If ant is not installed, it can 
 
 Then:
 `cd scs
+
 ant compile`
 
 It should all compile without errors. 

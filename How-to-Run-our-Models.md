@@ -6,6 +6,14 @@ Our models are implemented using the [SCS](https://github.com/mllofriu/scs) plat
 
 The Java SDK, version 7 or newer must be downloaded and installed. We recommend using the Oracle version. Follow [this](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) instructions to install it.
 
+# Getting SCS sources
+
+On a Linux environment, we recommend to clone the source. To do so, open a terminal and type
+
+`git clone git@github.com:mllofriu/scs.git`
+
+Alternatively, a zip of the source can be downloaded and extracted from the [SCS](https://github.com/mllofriu/scs) page.
+
 # Installing R
 
 Go to [this](https://www.r-project.org/) page for information. 
@@ -16,15 +24,7 @@ for (count in 1:length(installedpackages)) install.packages(installedpackages[co
 
 It might prompt for selecting a mirror the first time, pick any one.
 
-# Getting SCS sources
-
-On a Linux environment, we recommend to clone the source. To do so, open a terminal and type
-
-`git clone git@github.com:mllofriu/scs.git`
-
-Alternatively, a zip of the source can be downloaded and extracted from the [SCS](https://github.com/mllofriu/scs) page.
-
-# Compiling
+# Compiling SCS
 
 The compilation is done through the use of ant. If ant is not installed, it can be installed (in Ubuntu):
 `sudo apt-get install ant`

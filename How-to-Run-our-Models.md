@@ -20,9 +20,10 @@ The compilation is done through the use of ant. If ant is not installed, it can 
 `sudo apt-get install ant`
 
 Then:
-```cd scs
-
-ant compile```
+```bash
+cd scs
+ant compile
+```
 
 It should all compile without errors. 
 
@@ -33,8 +34,10 @@ After this step, you are ready to run any of the models.
 Go to [this](https://www.r-project.org/) page for information. 
 
 After installing R, some packages must be installed. In a terminal, cd into the scs folder. Execute R, and type:
-```load ("installedpackages.rda")
-for (count in 1:length(installedpackages)) install.packages(installedpackages[count])```
+```R
+load ("installedpackages.rda")
+for (count in 1:length(installedpackages)) install.packages(installedpackages[count])
+```
 
 It might prompt for selecting a mirror the first time, pick any one.
 

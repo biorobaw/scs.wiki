@@ -4,7 +4,7 @@ Our models are implemented using the [SCS](https://github.com/mllofriu/scs) plat
 
 # Installing Java
 
-The Java SDK, version 7 or newer must be downloaded and installed. We recommend using the Oracle version. Follow [this](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) instructions to install it.
+The Java SDK, version 7 or newer must be downloaded and installed. We recommend using the Oracle version. Follow [this](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html) instructions to install it, or [these](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-get-on-ubuntu-16-04) to use apt.
 
 # Getting SCS sources
 

@@ -6,7 +6,7 @@ This page contains instructions on how to configure Eclipse to develop SCS.
 
 This was last tested with Eclipse Oxygen and Oracle Java 8.
 
-# Instructions
+# Instructions for the master branch
 
 On the SCS folder, run ./scripts/setupEclipseProject.sh.
 
@@ -30,5 +30,29 @@ If the micronsl project does not compile once this is done, the source folder mi
 * Source
 * Add folder: src
 * Say yes to the option of removing the project as the source folder
+
+# Instructions for the v2 branch
+
+The v2 branch uses maven to manage dependencies and compile. 
+
+Some initial steps must be followed to use maven with eclipse: http://www.vogella.com/tutorials/EclipseMaven/article.html
+
+Once the maven indexes are updated, the projects can be imported:
+* Right click on the project explorer
+* Import...
+* General/existing projects
+* select the scs folder
+* import all three projects
+
+Add dependencies:
+* Right click on models - build path - configure build path
+* In projects add both projects
+* The same with the platform project, but add only micronsl
+
+For each project:
+* Right click - configure - convert to maven project
+* build the pom.xml file, as explained here http://www.vogella.com/tutorials/EclipseMaven/article.html section 3.2.
+
+
 
 

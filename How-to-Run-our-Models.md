@@ -15,7 +15,7 @@ On a Linux environment, we recommend to clone the source. To do so, open a termi
 Alternatively, a zip of the source can be downloaded and extracted from the [SCS](https://github.com/mllofriu/scs) page.
 
 # Compiling SCS
-
+## master branch
 The compilation is done through the use of ant. If ant is not installed, it can be installed (in Ubuntu):
 `sudo apt-get install ant`
 
@@ -26,6 +26,17 @@ ant compile
 ```
 
 It should all compile without errors. 
+
+## v2 branch
+The v2 branch switched to maven for dependency management and compilation. Maven might need to be installed, (in Ubuntu): `sudo apt-get install maven`
+
+Then:
+```bash
+cd scs
+mvn package
+```
+
+This will take a while at first, as it needs to download all packages.
 
 After this step, you are ready to run any of the models.
 

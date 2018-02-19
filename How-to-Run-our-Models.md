@@ -42,6 +42,8 @@ After this step, you are ready to run any of the models.
 
 # Installing R
 
+Before installing R packages, you'll need xml2-config (sudo apt install libxml2-dev).
+
 Go to [this](https://www.r-project.org/) page for information. 
 
 After installing R, some packages must be installed. In a terminal, cd into the scs folder. Execute R, and type:

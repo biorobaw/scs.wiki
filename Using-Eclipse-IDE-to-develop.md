@@ -40,18 +40,26 @@ Some initial steps must be followed to use maven with eclipse: http://www.vogell
 Once the maven indexes are updated, the projects can be imported:
 * Right click on the project explorer
 * Import...
-* General/existing projects
+* Maven/Existing maven projects
 * select the scs folder
-* import all three projects
+* Import the root scs and all dependencies
 
-Add dependencies:
-* Right click on models - build path - configure build path
-* In projects add both projects
-* The same with the platform project, but add only micronsl
-
-For each project:
-* Right click - configure - convert to maven project
-* build the pom.xml file, as explained here http://www.vogella.com/tutorials/EclipseMaven/article.html section 3.2.
+# Running a model
+To run a model from Eclipse:
+* Click on black arrow besides the green "play" button
+* Run configurations
+* On the left, Java Application
+* Click on new (the paper sheet with a plus sign)
+* Select models as project
+* Input edu.usf.experiment.Experiment as the main class
+* In arguments:
+** -display to show the GUI
+** then the usual arguments (see [How to run our models](https://github.com/biorobaw/scs/wiki/How-to-Run-our-Models))
+** one example: -display multiscalemodel/src/edu/usf/ratsim/model/pathplanning/graphbased/randomwalls/virtual.xml logs/randwalls Bug1 0
+** Set the working directory to your scs folder (by pressing File System)
+* Give the run configuration a name, at the top
+* Click run
+* Afterwards, the configuration will be available in the green play button.
 
 
 

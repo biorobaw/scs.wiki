@@ -52,6 +52,12 @@ for (count in 1:length(installedpackages)) install.packages(installedpackages[co
 
 It might prompt for selecting a mirror the first time, pick any one.
 
+For the v2 branch:
+```R
+load ("scripts/installedpackages.rda")
+for (count in 1:length(installedpackages)) install.packages(installedpackages[count])
+```
+
 # Running a model
 
 To run a model, one needs to specify the following:
